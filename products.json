@@ -1,1 +1,2 @@
-[{"id":"1","name":"Test T-Shirt","price":199,"originalPrice":499,"image":"","images":[],"category":"General","stock":100,"inStock":true}]
+[{"id": "1", "name": "Apna Lead Product Ka Naam Yahan Likho", "title": "Apna Lead Product Ka Naam Yahan Likho", "price": 499, "mrp": 999, "originalPrice": 999, "image": "", "images": [], "category": "General", "tag": "Bestseller", "stock": 100, "inStock": true, "description": "Is product ke baare me 1-2 line yahan likho"}]
+
